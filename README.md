@@ -230,10 +230,8 @@ Same data, same questions. The difference is mostly in how each tool lets you mo
 countries-comparison-dashboards/
 ├── README.md
 ├── data/
-│   ├── raw/
-│   │   └── Country Data Comparison.csv
-│   └── cleaned/
-│       └── Country_Data_Comparison_cleaned.xlsx
+│   ├── Country Data Comparison.csv
+│   └── Country_Data_Comparison_cleaned.xlsx
 ├── tableau/
 │   ├── Countries_Comparison.twbx
 │   └── screenshots/
