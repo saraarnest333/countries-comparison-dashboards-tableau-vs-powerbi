@@ -65,7 +65,7 @@ I took the data from a raw file to finished, interactive dashboards, and I built
 
 | Overview | Economy | Health & Population |
 |:---:|:---:|:---:|
-| ![Overview](power-bi/screenshots/overview.png) | ![Economy](power-bi/screenshots/economy.png) | ![Health](power-bi/screenshots/health-population.png) |
+| ![Overview](power-bi/screenshots/Overview.png) | ![Economy](power-bi/screenshots/Economy.png) | ![Health](power-bi/screenshots/Health-population.png) |
 
 ### Tableau
 
@@ -171,7 +171,7 @@ Infant mortality, fertility, HIV/AIDS and natural population increase.
 
 | Feature | Description |
 |---------|-------------|
-| **DAX measures** | Custom measures for the KPIs and calculations (see [`power-bi/dax-measures.md`](power-bi/dax-measures.md)) |
+| **DAX measures** | Custom measures for the KPIs and calculations (see [`power-bi/dax-measures.md`](power-bi/dax_measures.md)) |
 | **Parameters** | A metric switcher and a Top N slider |
 | **Navigation buttons** | Move between pages |
 | **Toggle buttons** | Switch between chart and table, and between oil, gas and electricity |
