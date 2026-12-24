@@ -65,7 +65,7 @@ I took the data from a raw file to finished, interactive dashboards, and I built
 
 | Overview | Economy | Health & Population |
 |:---:|:---:|:---:|
-| ![Overview](power-bi/screenshots/Overview.png) | ![Economy](power-bi/screenshots/Economy.png) | ![Health](power-bi/screenshots/Health-population.png) |
+| ![Overview](power-bi/screenshots/Overview.png) | ![Economy](power-bi/screenshots/Economy.png) | ![Health](power-bi/screenshots/Health.png) |
 
 ### Tableau
 
