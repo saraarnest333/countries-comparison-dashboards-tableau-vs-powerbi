@@ -71,7 +71,7 @@ I took the data from a raw file to finished, interactive dashboards, and I built
 
 | Overview | Health & Details |
 |:---:|:---:|
-| ![Overview](tableau/screenshots/overview.png) | ![Health](tableau/screenshots/health-details.png) |
+| ![Overview](tableau/screenshots/overview.png) | ![Health](tableau/screenshots/Health & Details.png) |
 
 📄 **Full slides (PDF):** [`docs/Countries Comparison Dashboard.pdf`](docs/Countries%20Comparison%20Dashboard.pdf)
 
